@@ -1,5 +1,3 @@
-# .github
-
 # BusyBucket
 
 ### We Clean. You Relax.
